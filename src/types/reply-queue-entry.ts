@@ -1,9 +1,9 @@
-import { PhoenixOkReply, PhoenixReply } from './reply'
+import { PhoenixOkReply, PhoenixReply } from './reply.js'
 import {
   PhoenixConnectionError,
   PhoenixInternalServerError,
   PhoenixRespondedWithError,
-} from './errors'
+} from './errors.js'
 
 /**
  * A container object representing a promise waiting on a reply from the Phoenix server.

@@ -6,13 +6,13 @@ import {
   PhoenixInvalidTopicError,
   PhoenixRespondedWithError,
   PhoenixTimeoutError,
-} from './types/errors'
-import { PhoenixTopic, TopicMessageHandler, TopicStatuses } from './types/topic'
-import { WebsocketStatuses } from './types/websocket-statuses'
-import { PhoenixMessage } from './types/message'
-import { PhoenixOkReply, PhoenixReply } from './types/reply'
-import { PhoenixWebsocketLogLevels } from './types/log-levels'
-import { ReplyQueueEntry } from './types/reply-queue-entry'
+} from './types/errors.js'
+import { PhoenixTopic, TopicMessageHandler, TopicStatuses } from './types/topic.js'
+import { WebsocketStatuses } from './types/websocket-statuses.js'
+import { PhoenixMessage } from './types/message.js'
+import { PhoenixOkReply, PhoenixReply } from './types/reply.js'
+import { PhoenixWebsocketLogLevels } from './types/log-levels.js'
+import { ReplyQueueEntry } from './types/reply-queue-entry.js'
 
 /**
  * Represents a connection instance to a Phoenix Sockets endpoint.
@@ -828,8 +828,8 @@ export class PhoenixWebsocket {
   }
 }
 
-export * from './types/errors'
-export * from './types/log-levels'
-export * from './types/reply'
-export { TopicStatuses, type TopicMessageHandler } from './types/topic'
-export * from './types/websocket-statuses'
+export * from './types/errors.js'
+export * from './types/log-levels.js'
+export * from './types/reply.js'
+export { TopicStatuses, type TopicMessageHandler } from './types/topic.js'
+export * from './types/websocket-statuses.js'

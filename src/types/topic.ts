@@ -1,11 +1,11 @@
-import { PhoenixReply } from './reply'
-import { ReplyQueueEntry } from './reply-queue-entry'
+import { PhoenixReply } from './reply.js'
+import { ReplyQueueEntry } from './reply-queue-entry.js'
 import {
   PhoenixConnectionError,
   PhoenixDisconnectedError,
   PhoenixInternalServerError,
   PhoenixRespondedWithError,
-} from './errors'
+} from './errors.js'
 
 /**
  * Represents a callback that gets called and passed an optional payload when receiving a pre-defined message from a subscribed topic.
