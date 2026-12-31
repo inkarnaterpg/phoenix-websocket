@@ -1,4 +1,4 @@
-import { PhoenixReply } from './reply'
+import { PhoenixReply } from './reply.js'
 
 /**
  * Base class for all phoenix-websocket error types.
